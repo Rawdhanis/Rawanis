@@ -1,0 +1,27 @@
+RAWANIS V7 — SITE WEB COMPLET (VERSION DE PREVISUALISATION)
+
+OUVRIR LE SITE
+- Décompresser RAWANIS_V7_Site_Complet.zip.
+- Ouvrir le dossier RAWANIS_V7 puis appuyer sur index.html.
+- Pour une prévisualisation locale complète, ouvrir le dossier avec un serveur web statique (les fichiers JSON sont chargés par fetch). Sur Android, une application de serveur local ou un hébergement web est nécessaire pour charger les données.
+
+CONTENU
+- Page d’accueil responsive, catalogue de 21 destinations, 21 pages indépendantes.
+- Visuels locaux optimisés WebP, identité bleu nuit #102B50 et bleu ciel #79C9F2.
+- Interface FR/EN/AR, bascule RTL pour l’arabe.
+- Formulaire de demande qui prépare un e-mail à rawanis.contact@gmail.com. Il ne confirme pas une réservation et nécessite l’application e-mail configurée.
+- Contacts : +216 53 881 470 / +216 53 345 885 / +33 7 59 97 20 42.
+- Thème WordPress dans wordpress-theme/rawanis pour gestion CMS des destinations.
+
+LIMITES ET TRANSPARENCE
+- Il s’agit d’un site prêt à prévisualiser et à déployer, pas d’un site déjà publié en ligne. Aucun hébergement, domaine, base de données ou boîte mail n’est configuré par ce ZIP.
+- Le thème WordPress fournit un type de contenu Destinations ; il faut installer WordPress et saisir/importer les fiches pour administrer le site depuis le CMS.
+- Les visuels de destination sont des visuels d’illustration générés en mosaïque puis découpés, pas des photographies documentaires certifiées. Ils doivent être remplacés par des images réelles avec droits vérifiés avant commercialisation. La Tunisie utilise le visuel de l’univers RAWANIS comme illustration provisoire.
+- Les descriptions et monuments sont des pistes éditoriales. Vérifier les accès, conditions, durées, partenaires, tarifs, visas et droits médias avant toute offre vendable. Aucun prix ni disponibilité n’est inventé.
+- Le formulaire utilise mailto (pas de serveur d’envoi ni stockage des demandes). Pour une vraie gestion de réservations, connecter un service de formulaire/CRM et sécuriser les données.
+
+INSTALLATION CMS WORDPRESS
+- Le dossier wordpress-theme/rawanis contient un vrai thème WordPress avec le type de contenu Destinations.
+- Un fichier ZIP installable du thème est inclus : wordpress-theme/RAWANIS_WordPress_Theme.zip.
+- Dans WordPress : Apparence > Thèmes > Ajouter > Téléverser un thème, choisir ce ZIP, installer puis activer.
+- Ajouter les destinations depuis le menu Destinations de l’administration, avec une image mise en avant et le texte de présentation.
