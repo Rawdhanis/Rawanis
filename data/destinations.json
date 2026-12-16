@@ -1,0 +1,317 @@
+[
+  {
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Baies spectaculaires, villes vibrantes et patrimoine culturel.",
+    "sights": [
+      "Baie d’Ha Long",
+      "Hanoï",
+      "Huê",
+      "Hoi An"
+    ],
+    "image": "../assets/destinations/vietnam.webp",
+    "url": "vietnam.html"
+  },
+  {
+    "slug": "indonesie",
+    "name": "Indonésie",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Un archipel d’îles, de temples et de paysages tropicaux. Circuit proposé : 3 nuits à Java et 5 nuits à Bali.",
+    "sights": [
+      "Borobudur",
+      "Prambanan",
+      "Rizières de Tegallalang",
+      "Uluwatu"
+    ],
+    "image": "../assets/destinations/indonesie.webp",
+    "url": "indonesie.html"
+  },
+  {
+    "slug": "thailande",
+    "name": "Thaïlande",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Temples, marchés, cuisine parfumée et plages tropicales.",
+    "sights": [
+      "Wat Arun",
+      "Grand Palais",
+      "Chiang Mai",
+      "Îles du Sud"
+    ],
+    "image": "../assets/destinations/thailande.webp",
+    "url": "thailande.html"
+  },
+  {
+    "slug": "malaisie",
+    "name": "Malaisie",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Villes contemporaines, héritage multiculturel et forêts luxuriantes.",
+    "sights": [
+      "Tours Petronas",
+      "Batu Caves",
+      "George Town",
+      "Bornéo"
+    ],
+    "image": "../assets/destinations/malaisie.webp",
+    "url": "malaisie.html"
+  },
+  {
+    "slug": "inde",
+    "name": "Inde",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Un voyage de couleurs, de palais, de spiritualité et de traditions.",
+    "sights": [
+      "Taj Mahal",
+      "Fort d’Agra",
+      "Jaipur",
+      "Delhi"
+    ],
+    "image": "../assets/destinations/inde.webp",
+    "url": "inde.html"
+  },
+  {
+    "slug": "philippines",
+    "name": "Philippines",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Lagons turquoise, îles sauvages et aventures en pleine nature.",
+    "sights": [
+      "Palawan",
+      "El Nido",
+      "Chocolate Hills",
+      "Cebu"
+    ],
+    "image": "../assets/destinations/philippines.webp",
+    "url": "philippines.html"
+  },
+  {
+    "slug": "sri-lanka",
+    "name": "Sri Lanka",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Temples, plantations de thé, plages et nature généreuse.",
+    "sights": [
+      "Sigiriya",
+      "Kandy",
+      "Plantations de thé",
+      "Galle"
+    ],
+    "image": "../assets/destinations/sri-lanka.webp",
+    "url": "sri-lanka.html"
+  },
+  {
+    "slug": "russie",
+    "name": "Russie",
+    "region": "Eurasie",
+    "duration": "À définir",
+    "intro": "Architecture monumentale, culture et grands paysages. Destination soumise aux conditions d’accès et de voyage en vigueur.",
+    "sights": [
+      "Place Rouge",
+      "Cathédrale Saint-Basile",
+      "Saint-Pétersbourg",
+      "Musée de l’Ermitage"
+    ],
+    "image": "../assets/destinations/russie.webp",
+    "url": "russie.html"
+  },
+  {
+    "slug": "espagne",
+    "name": "Espagne",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "Art, villes historiques, littoral et art de vivre méditerranéen.",
+    "sights": [
+      "Sagrada Família",
+      "Parc Güell",
+      "Alhambra",
+      "Séville"
+    ],
+    "image": "../assets/destinations/espagne.webp",
+    "url": "espagne.html"
+  },
+  {
+    "slug": "france",
+    "name": "France",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "Patrimoine, gastronomie, culture et paysages variés.",
+    "sights": [
+      "Tour Eiffel",
+      "Musée du Louvre",
+      "Mont-Saint-Michel",
+      "Provence"
+    ],
+    "image": "../assets/destinations/france.webp",
+    "url": "france.html"
+  },
+  {
+    "slug": "italie",
+    "name": "Italie",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "L’art de vivre italien entre cités d’art, gastronomie et littoral.",
+    "sights": [
+      "Colisée",
+      "Fontaine de Trevi",
+      "Florence",
+      "Venise"
+    ],
+    "image": "../assets/destinations/italie.webp",
+    "url": "italie.html"
+  },
+  {
+    "slug": "portugal",
+    "name": "Portugal",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "Côtes atlantiques, quartiers historiques et douceur de vivre.",
+    "sights": [
+      "Tour de Belém",
+      "Tramway de Lisbonne",
+      "Porto",
+      "Algarve"
+    ],
+    "image": "../assets/destinations/portugal.webp",
+    "url": "portugal.html"
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "region": "Europe / Asie",
+    "duration": "5 nuits",
+    "intro": "Une ville fascinante entre deux continents, histoire et saveurs.",
+    "sights": [
+      "Sainte-Sophie",
+      "Mosquée Bleue",
+      "Palais de Topkapi",
+      "Bosphore"
+    ],
+    "image": "../assets/destinations/istanbul.webp",
+    "url": "istanbul.html"
+  },
+  {
+    "slug": "maroc",
+    "name": "Maroc",
+    "region": "Afrique",
+    "duration": "5 nuits",
+    "intro": "Médinas, kasbahs, montagnes et hospitalité marocaine.",
+    "sights": [
+      "Aït-ben-Haddou",
+      "Médina de Marrakech",
+      "Jardin Majorelle",
+      "Désert d’Agafay"
+    ],
+    "image": "../assets/destinations/maroc.webp",
+    "url": "maroc.html"
+  },
+  {
+    "slug": "egypte",
+    "name": "Égypte",
+    "region": "Afrique",
+    "duration": "5 nuits",
+    "intro": "Sur les traces des pharaons, entre monuments antiques et Nil.",
+    "sights": [
+      "Pyramides de Gizeh",
+      "Sphinx",
+      "Temple de Karnak",
+      "Louxor"
+    ],
+    "image": "../assets/destinations/egypte.webp",
+    "url": "egypte.html"
+  },
+  {
+    "slug": "afrique-du-sud",
+    "name": "Afrique du Sud",
+    "region": "Afrique",
+    "duration": "À définir",
+    "intro": "Océans, grands espaces, villes vibrantes et nature spectaculaire.",
+    "sights": [
+      "Montagne de la Table",
+      "Cape Point",
+      "Boulders Beach",
+      "Route des Jardins"
+    ],
+    "image": "../assets/destinations/afrique-du-sud.webp",
+    "url": "afrique-du-sud.html"
+  },
+  {
+    "slug": "tanzanie",
+    "name": "Tanzanie",
+    "region": "Afrique",
+    "duration": "À définir",
+    "intro": "Safaris, paysages grandioses et escapades sur les plages de l’océan Indien.",
+    "sights": [
+      "Parc du Serengeti",
+      "Cratère du Ngorongoro",
+      "Kilimandjaro",
+      "Zanzibar"
+    ],
+    "image": "../assets/destinations/tanzanie.webp",
+    "url": "tanzanie.html"
+  },
+  {
+    "slug": "seychelles",
+    "name": "Seychelles",
+    "region": "Afrique",
+    "duration": "À définir",
+    "intro": "Un paradis insulaire entre plages granitiques et nature préservée.",
+    "sights": [
+      "Anse Source d’Argent",
+      "Vallée de Mai",
+      "Anse Lazio",
+      "Parc marin Sainte-Anne"
+    ],
+    "image": "../assets/destinations/seychelles.webp",
+    "url": "seychelles.html"
+  },
+  {
+    "slug": "bresil-rio",
+    "name": "Brésil – Rio de Janeiro",
+    "region": "Amériques",
+    "duration": "À définir",
+    "intro": "Énergie brésilienne, panoramas mythiques et plages iconiques.",
+    "sights": [
+      "Christ Rédempteur",
+      "Pain de Sucre",
+      "Plage de Copacabana",
+      "Escaliers Selarón"
+    ],
+    "image": "../assets/destinations/bresil-rio.webp",
+    "url": "bresil-rio.html"
+  },
+  {
+    "slug": "cuba",
+    "name": "Cuba",
+    "region": "Amériques",
+    "duration": "À définir",
+    "intro": "Architecture colorée, musique, histoire et paysages caribéens.",
+    "sights": [
+      "Vieille Havane",
+      "Malecón",
+      "Viñales",
+      "Trinidad"
+    ],
+    "image": "../assets/destinations/cuba.webp",
+    "url": "cuba.html"
+  },
+  {
+    "slug": "tunisie",
+    "name": "Tunisie",
+    "region": "Afrique du Nord",
+    "duration": "À définir",
+    "intro": "Notre destination phare : patrimoine, Méditerranée, désert et art de vivre tunisien.",
+    "sights": [
+      "Amphithéâtre d’El Jem",
+      "Médina de Tunis",
+      "Sidi Bou Saïd",
+      "Sahara tunisien"
+    ],
+    "image": "../assets/destinations/tunisie.webp",
+    "url": "tunisie.html"
+  }
+]
