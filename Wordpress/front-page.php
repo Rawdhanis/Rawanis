@@ -1,0 +1,10 @@
+<?php get_header(); ?>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">Le monde, à votre rythme</div><h1>Le monde, <span>au-delà de l’imagination.</span></h1><p>Explorez des destinations inspirantes, imaginez votre prochain voyage et construisez une expérience qui vous ressemble.</p><div class="hero-actions"><a class="btn" href="<?php echo esc_url(get_post_type_archive_link('destination')); ?>">Explorer les destinations</a><a class="btn btn-outline" href="mailto:rawanis.contact@gmail.com">Nous contacter</a></div></div></div></section>
+<section class="section"><div class="wrap"><div class="section-head"><div class="eyebrow">RAWANIS TravelTech</div><h2>Nos destinations</h2><p>21 horizons, mille façons de voyager.</p></div><div class="grid">
+<?php $destinations = new WP_Query(array('post_type'=>'destination','posts_per_page'=>21)); if($destinations->have_posts()): while($destinations->have_posts()):$destinations->the_post(); ?>
+<article class="destination-card"><a href="<?php the_permalink(); ?>"><?php if(has_post_thumbnail()) the_post_thumbnail('large'); ?><div class="card-body"><h3><?php the_title(); ?></h3><?php the_excerpt(); ?><span class="text-link">Découvrir →</span></div></a></article>
+<?php endwhile; wp_reset_postdata(); else: ?><p>Ajoutez vos fiches dans le menu Destinations de l’administration WordPress.</p><?php endif; ?>
+</div></div></section>
+<section class="feature-band"><div class="wrap features"><div class="feature"><span class="symbol">✧</span><div><b>Premium accessible</b><small>Des voyages pensés avec soin</small></div></div><div class="feature"><span class="symbol">◎</span><div><b>21 destinations</b><small>Tunisie & monde</small></div></div><div class="feature"><span class="symbol">◇</span><div><b>Demande personnalisée</b><small>Confirmation avant réservation</small></div></div><div class="feature"><span class="symbol">☏</span><div><b>Accompagnement</b><small>Une équipe à votre écoute</small></div></div></div></section>
+</main><?php get_footer(); ?>
