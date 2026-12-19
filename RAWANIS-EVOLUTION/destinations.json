@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Baies spectaculaires, villes vibrantes et patrimoine culturel.",
+    "highlights": [
+      "Baie d’Ha Long",
+      "Hanoï",
+      "Huê",
+      "Hoi An"
+    ],
+    "image": "../Assets/Destinations/vietnam.webp",
+    "style": "Nature, culture et découverte",
+    "description": "Découvrir les paysages karstiques de la baie d’Ha Long, l’énergie de Hanoï et les ruelles historiques de Hoi An."
+  },
+  {
+    "slug": "indonesie",
+    "name": "Indonésie",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Un archipel d’îles, de temples et de paysages tropicaux.",
+    "highlights": [
+      "Borobudur",
+      "Prambanan",
+      "Rizières de Tegallalang",
+      "Uluwatu"
+    ],
+    "image": "../Assets/Destinations/indonesie.webp",
+    "style": "Îles, patrimoine et détente",
+    "description": "Associer Java et Bali entre temples, rizières, villages et littoral."
+  },
+  {
+    "slug": "thailande",
+    "name": "Thaïlande",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Temples, marchés, cuisine parfumée et plages tropicales.",
+    "highlights": [
+      "Wat Arun",
+      "Grand Palais",
+      "Chiang Mai",
+      "Îles du Sud"
+    ],
+    "image": "../Assets/Destinations/thailande.webp",
+    "style": "Culture et littoral",
+    "description": "Explorer Bangkok, découvrir le nord culturel puis profiter des paysages insulaires."
+  },
+  {
+    "slug": "malaisie",
+    "name": "Malaisie",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Villes contemporaines, héritage multiculturel et forêts luxuriantes.",
+    "highlights": [
+      "Tours Petronas",
+      "Batu Caves",
+      "George Town",
+      "Bornéo"
+    ],
+    "image": "../Assets/Destinations/malaisie.webp",
+    "style": "Ville et nature",
+    "description": "Découvrir Kuala Lumpur, le patrimoine de Penang et les paysages naturels de Bornéo."
+  },
+  {
+    "slug": "inde",
+    "name": "Inde",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Un voyage de couleurs, de palais, de spiritualité et de traditions.",
+    "highlights": [
+      "Taj Mahal",
+      "Fort d’Agra",
+      "Jaipur",
+      "Delhi"
+    ],
+    "image": "../Assets/Destinations/inde.webp",
+    "style": "Patrimoine et culture",
+    "description": "Un itinéraire culturel autour du Triangle d’Or, entre Delhi, Agra et Jaipur."
+  },
+  {
+    "slug": "philippines",
+    "name": "Philippines",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Lagons turquoise, îles sauvages et aventures en pleine nature.",
+    "highlights": [
+      "Palawan",
+      "El Nido",
+      "Chocolate Hills",
+      "Cebu"
+    ],
+    "image": "../Assets/Destinations/philippines.webp",
+    "style": "Îles et plein air",
+    "description": "Composer un séjour entre lagons, îles et découvertes naturelles."
+  },
+  {
+    "slug": "sri-lanka",
+    "name": "Sri Lanka",
+    "region": "Asie",
+    "duration": "8 nuits",
+    "intro": "Temples, plantations de thé, plages et nature généreuse.",
+    "highlights": [
+      "Sigiriya",
+      "Kandy",
+      "Plantations de thé",
+      "Galle"
+    ],
+    "image": "../Assets/Destinations/sri-lanka.webp",
+    "style": "Nature et patrimoine",
+    "description": "Relier les sites culturels de l’intérieur, les plantations de thé et le littoral."
+  },
+  {
+    "slug": "russie",
+    "name": "Russie",
+    "region": "Eurasie",
+    "duration": "À définir",
+    "intro": "Architecture monumentale, culture et grands paysages.",
+    "highlights": [
+      "Place Rouge",
+      "Cathédrale Saint-Basile",
+      "Saint-Pétersbourg",
+      "Musée de l’Ermitage"
+    ],
+    "image": "../Assets/Destinations/russie.webp",
+    "style": "Culture et architecture",
+    "description": "Un projet à adapter aux conditions d’accès, aux formalités et aux recommandations officielles en vigueur."
+  },
+  {
+    "slug": "espagne",
+    "name": "Espagne",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "Art, villes historiques, littoral et art de vivre méditerranéen.",
+    "highlights": [
+      "Sagrada Família",
+      "Parc Güell",
+      "Alhambra",
+      "Séville"
+    ],
+    "image": "../Assets/Destinations/espagne.webp",
+    "style": "Art de vivre et culture",
+    "description": "Choisir un parcours urbain et culturel entre Barcelone, l’Andalousie et ses grands sites."
+  },
+  {
+    "slug": "france",
+    "name": "France",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "Patrimoine, gastronomie, culture et paysages variés.",
+    "highlights": [
+      "Tour Eiffel",
+      "Musée du Louvre",
+      "Mont-Saint-Michel",
+      "Provence"
+    ],
+    "image": "../Assets/Destinations/france.webp",
+    "style": "Culture et gastronomie",
+    "description": "Construire un séjour selon les régions : capitale, patrimoine, villages et paysages."
+  },
+  {
+    "slug": "italie",
+    "name": "Italie",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "L’art de vivre italien entre cités d’art, gastronomie et littoral.",
+    "highlights": [
+      "Colisée",
+      "Fontaine de Trevi",
+      "Florence",
+      "Venise"
+    ],
+    "image": "../Assets/Destinations/italie.webp",
+    "style": "Art, histoire et gastronomie",
+    "description": "Associer Rome, Florence et Venise ou privilégier une région pour un rythme plus doux."
+  },
+  {
+    "slug": "portugal",
+    "name": "Portugal",
+    "region": "Europe",
+    "duration": "5 nuits",
+    "intro": "Côtes atlantiques, quartiers historiques et douceur de vivre.",
+    "highlights": [
+      "Tour de Belém",
+      "Tramway de Lisbonne",
+      "Porto",
+      "Algarve"
+    ],
+    "image": "../Assets/Destinations/portugal.webp",
+    "style": "Villes et océan",
+    "description": "Découvrir Lisbonne et Porto, avec une extension possible vers les paysages de l’Algarve."
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "region": "Europe / Asie",
+    "duration": "5 nuits",
+    "intro": "Une ville fascinante entre deux continents, histoire et saveurs.",
+    "highlights": [
+      "Sainte-Sophie",
+      "Mosquée Bleue",
+      "Palais de Topkapi",
+      "Bosphore"
+    ],
+    "image": "../Assets/Destinations/istanbul.webp",
+    "style": "Escapade urbaine et patrimoine",
+    "description": "Explorer les quartiers historiques, les rives du Bosphore et les marchés emblématiques."
+  },
+  {
+    "slug": "maroc",
+    "name": "Maroc",
+    "region": "Afrique",
+    "duration": "5 nuits",
+    "intro": "Médinas, kasbahs, montagnes et hospitalité marocaine.",
+    "highlights": [
+      "Aït-ben-Haddou",
+      "Médina de Marrakech",
+      "Jardin Majorelle",
+      "Désert d’Agafay"
+    ],
+    "image": "../Assets/Destinations/maroc.webp",
+    "style": "Culture et paysages",
+    "description": "Associer médina, patrimoine architectural et paysages de l’Atlas ou du désert."
+  },
+  {
+    "slug": "egypte",
+    "name": "Égypte",
+    "region": "Afrique",
+    "duration": "5 nuits",
+    "intro": "Sur les traces des pharaons, entre monuments antiques et Nil.",
+    "highlights": [
+      "Pyramides de Gizeh",
+      "Sphinx",
+      "Temple de Karnak",
+      "Louxor"
+    ],
+    "image": "../Assets/Destinations/egypte.webp",
+    "style": "Histoire et croisière",
+    "description": "Imaginer un parcours autour du Caire et de la Haute-Égypte, selon les dates et transports."
+  },
+  {
+    "slug": "afrique-du-sud",
+    "name": "Afrique du Sud",
+    "region": "Afrique",
+    "duration": "À définir",
+    "intro": "Océans, grands espaces, villes vibrantes et nature spectaculaire.",
+    "highlights": [
+      "Montagne de la Table",
+      "Cape Point",
+      "Boulders Beach",
+      "Route des Jardins"
+    ],
+    "image": "../Assets/Destinations/afrique-du-sud.webp",
+    "style": "Nature et grands espaces",
+    "description": "Découvrir Le Cap, ses paysages côtiers et les routes panoramiques du pays."
+  },
+  {
+    "slug": "tanzanie",
+    "name": "Tanzanie",
+    "region": "Afrique",
+    "duration": "À définir",
+    "intro": "Safaris, paysages grandioses et escapades sur les plages de l’océan Indien.",
+    "highlights": [
+      "Parc du Serengeti",
+      "Cratère du Ngorongoro",
+      "Kilimandjaro",
+      "Zanzibar"
+    ],
+    "image": "../Assets/Destinations/tanzanie.webp",
+    "style": "Nature et aventure",
+    "description": "Composer un voyage entre parcs naturels et séjour balnéaire, avec opérateurs autorisés."
+  },
+  {
+    "slug": "seychelles",
+    "name": "Seychelles",
+    "region": "Afrique",
+    "duration": "À définir",
+    "intro": "Un archipel insulaire entre plages granitiques et nature préservée.",
+    "highlights": [
+      "Anse Source d’Argent",
+      "Vallée de Mai",
+      "Anse Lazio",
+      "Parc marin Sainte-Anne"
+    ],
+    "image": "../Assets/Destinations/seychelles.webp",
+    "style": "Évasion insulaire",
+    "description": "Prévoir un séjour multi-îles selon les liaisons maritimes et aériennes disponibles."
+  },
+  {
+    "slug": "bresil-rio",
+    "name": "Brésil – Rio de Janeiro",
+    "region": "Amériques",
+    "duration": "À définir",
+    "intro": "Énergie brésilienne, panoramas mythiques et plages iconiques.",
+    "highlights": [
+      "Christ Rédempteur",
+      "Pain de Sucre",
+      "Plage de Copacabana",
+      "Escaliers Selarón"
+    ],
+    "image": "../Assets/Destinations/bresil-rio.webp",
+    "style": "Ville, culture et littoral",
+    "description": "Découvrir les quartiers de Rio, ses panoramas et sa vie culturelle."
+  },
+  {
+    "slug": "cuba",
+    "name": "Cuba",
+    "region": "Amériques",
+    "duration": "À définir",
+    "intro": "Architecture colorée, musique, histoire et paysages caribéens.",
+    "highlights": [
+      "Vieille Havane",
+      "Malecón",
+      "Viñales",
+      "Trinidad"
+    ],
+    "image": "../Assets/Destinations/cuba.webp",
+    "style": "Culture et ambiance caribéenne",
+    "description": "Associer patrimoine urbain, paysages ruraux et étapes balnéaires selon les possibilités."
+  },
+  {
+    "slug": "tunisie",
+    "name": "Tunisie",
+    "region": "Afrique du Nord",
+    "duration": "À définir",
+    "intro": "Notre destination phare : patrimoine, Méditerranée, désert et art de vivre tunisien.",
+    "highlights": [
+      "Amphithéâtre d’El Jem",
+      "Médina de Tunis",
+      "Sidi Bou Saïd",
+      "Sahara tunisien"
+    ],
+    "image": "../Assets/Destinations/tunisie.webp",
+    "style": "Patrimoine, mer et désert",
+    "description": "Découvrir Tunis, les sites antiques, les villages côtiers, les oasis et les paysages du Sud."
+  }
+]
