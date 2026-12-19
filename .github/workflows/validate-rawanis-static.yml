@@ -1,0 +1,23 @@
+name: Validate RAWANIS static build
+
+on:
+  push:
+    branches:
+      - architecture/rawanis-zero-cost-cloudflare
+  pull_request:
+    branches:
+      - architecture/rawanis-zero-cost-cloudflare
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Build Cloudflare Pages output
+        run: bash scripts/build-cloudflare.sh
+      - name: Validate catalogue, pages and images
+        run: node scripts/validate-static-site.mjs
